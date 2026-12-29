@@ -38,11 +38,11 @@
     "otpauth": "^9.6.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1",
-    "vitest": "^5.1.0"
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=24.13"
@@ -50,5 +50,5 @@
   "publishConfig": {
     "access": "public"
   },
-  "packageManager": "pnpm@10.26.2"
+  "packageManager": "pnpm@12.31.0"
 }
